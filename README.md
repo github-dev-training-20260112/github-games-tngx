@@ -7,3 +7,6 @@ You can play the game at: https://github-dev-training-20260112.github.io/github-
 >> _*SUPPORTED BROWSERS*: Chrome, Firefox, Safari, Opera and IE9+_
 
 This fun open source game was cloned from: https://github.com/jakesgordon/javascript-tetris
+
+
+🎉🎉🎉🎉
